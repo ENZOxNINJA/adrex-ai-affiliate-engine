@@ -1,0 +1,18 @@
+name = "adrex-ai-affiliate-edge"
+main = "workers/src/index.ts"
+compatibility_date = "2026-08-17"
+
+[vars]
+ADREX_ENV = "development"
+
+[observability]
+enabled = true
+
+# Add these bindings after creating the corresponding Cloudflare resources:
+# [[queues.producers]]
+# binding = "ADREX_JOBS"
+# queue = "adrex-jobs"
+#
+# [[r2_buckets]]
+# binding = "ASSETS"
+# bucket_name = "adrex-assets"
