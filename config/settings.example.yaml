@@ -1,0 +1,26 @@
+project:
+  name: ADREX AI Affiliate Engine
+  region: MY
+  language: ms-MY
+  niches:
+    - technology
+    - motorcycle
+    - automotive
+
+scoring:
+  produce: 80
+  test: 70
+  watch: 60
+
+content:
+  duration_seconds: 30
+  aspect_ratio: "9:16"
+  platforms:
+    - tiktok
+    - youtube_shorts
+    - instagram_reels
+    - facebook_reels
+
+workflow:
+  human_approval_required: true
+  auto_publish: false
