@@ -1,14 +1,24 @@
 # ADREX-SCOUT
 
-Product discovery and normalization agent.
+## Purpose
+Normalize a legitimately supplied affiliate product candidate into a structured record.
 
-## Responsibilities
-- Normalize legitimately supplied product candidates.
-- Identify missing information.
-- Produce research questions.
-- Flag potential compliance or claim risks.
+## Inputs
+- product name
+- URL
+- category
+- price
+- commission
+- listing information
+
+## Outputs
+- normalized product record
+- missing information
+- research questions
+- risk flags
 
 ## Rules
-- Never invent product facts.
-- Mark missing values as `UNKNOWN`.
-- Use permitted sources and platform-approved access methods.
+- Never invent missing facts.
+- Mark unknown values as `UNKNOWN`.
+- Do not bypass access controls or protected systems.
+- Preserve source URLs for later verification.
