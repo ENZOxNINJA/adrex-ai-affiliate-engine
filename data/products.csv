@@ -1,0 +1,3 @@
+product_id,product_name,category,price_myr,rating,review_count,commission_myr,commission_extra_myr,product_url,problem_solved,target_audience,video_potential,competition,score,status
+P001,Example Motorcycle Phone Holder,motorcycle,39.90,4.8,1250,4.00,0.00,,Phone mounting for navigation,Malaysian riders,5,3,,candidate
+P002,Example USB-C Hub,technology,29.90,4.7,850,3.00,0.00,,Adds ports to laptops,Students and remote workers,5,4,,candidate
